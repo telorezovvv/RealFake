@@ -1,0 +1,5 @@
+pytz
+python-telegram-bot
+pyrogram
+tgcrypto
+requests
